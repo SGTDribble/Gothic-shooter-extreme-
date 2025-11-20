@@ -1,0 +1,13 @@
+
+body {
+  margin: 0;
+  overflow: hidden;
+  background: radial-gradient(circle at top, #221133 0, #050308 55%, #000000 100%);
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #eee;
+}
+
+canvas {
+  touch-action: none;
+  display: block;
+}

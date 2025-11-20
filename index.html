@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>Gothic Blaster</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('serviceworker.js');
+    }
+  </script>
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <!-- Audio (replace with real sci‑fi sounds later) -->
+  <audio id="s-shoot" src="shoot.mp3"></audio>
+  <audio id="s-explode" src="explode.mp3"></audio>
+  <audio id="s-power" src="powerup.mp3"></audio>
+
+  <script src="game.js"></script>
+</body>
+</html>
